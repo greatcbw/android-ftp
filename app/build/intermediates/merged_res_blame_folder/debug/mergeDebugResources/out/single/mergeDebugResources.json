@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.7\\com.example.ftp.app-debug-31:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.7\\com.example.ftp.app-main-33:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.ftp.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.example.ftp.app-main-33:/layout/activity_main.xml"
+    }
+]
